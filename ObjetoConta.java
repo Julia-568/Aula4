@@ -14,6 +14,7 @@ public class ObjetoConta {
 		System.out.println();
 		
 		conta1.sacar();
+		System.out.println();
 		conta1.exibirConta();
 		
 		System.out.println();

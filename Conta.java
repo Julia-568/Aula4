@@ -39,7 +39,11 @@ public class Conta {
 		System.out.println("Informe o valor de saque: ");
 		int saque = ler.nextInt();
 		
-		saldo -=  saque;
+		if (saldo >= saque ) {
+			saldo -=  saque;
+		} else {
+			System.out.println("Saldo insuficiente!");
+		}
 	
 	}
 	public void depositar() {
